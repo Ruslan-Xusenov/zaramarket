@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Maxfiylik siyosati va hisobni o‘chirish — ZaraMarket</title>
+  <link rel="icon" type="image/png" href="/assets/zaramarket-icon.png" />
+  <style>
+    :root {
+      --bg: #F5F5F7;
+      --surface: #FFFFFF;
+      --text: #1D1D1F;
+      --text-secondary: #515154;
+      --blue: #0066CC;
+      --danger: #D92D20;
+      --hairline: rgba(60, 60, 67, 0.16);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #1C1C1E;
+        --text: #F5F5F7;
+        --text-secondary: #A1A1A6;
+        --blue: #2997FF;
+        --danger: #FF453A;
+        --hairline: rgba(84, 84, 88, 0.5);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 48px) 20px 64px;
+    }
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      min-height: 44px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 38px);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .updated {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 22px;
+      padding: clamp(20px, 3vw, 26px);
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+    }
+    p, li {
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    ul, ol {
+      padding-left: 20px;
+      margin: 0;
+    }
+    strong { color: var(--text); }
+    .danger-title { color: var(--danger); }
+    .contact {
+      border-top: 1px solid var(--hairline);
+      padding-top: 14px;
+      margin-top: 14px;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="/">‹ Bosh sahifaga qaytish</a>
+    <h1>Maxfiylik siyosati</h1>
+    <div class="updated">Oxirgi yangilanish: 17-dekabr, 2026-yil · ZaraMarket (zaramarket.rustamovich.uz)</div>
+
+    <section class="card">
+      <h2>1. Qanday ma’lumotlar yig‘iladi?</h2>
+      <p>ZaraMarket ilovasi faqat buyurtma berish, yetkazib berish va hamkorlik xizmatlarini bajarish uchun zarur ma’lumotlarni qayta ishlaydi:</p>
+      <ul>
+        <li><strong>Hisob ma’lumotlari:</strong> Ism, telefon raqami (ixtiyoriy email) va xavfsiz shifrlangan parol.</li>
+        <li><strong>Yetkazib berish ma’lumotlari:</strong> Siz kiritgan yoki GPS orqali aniqlagan manzil va qo‘shimcha izoh.</li>
+        <li><strong>Qurilma ruxsatlari:</strong> Joylashuv ruxsati faqat manzilni tez kiritish uchun, kamera va galereya esa biznes egalari tomonidan mahsulot va do‘kon rasmini yuklash uchun ishlatiladi.</li>
+        <li><strong>Push xabarnoma tokeni:</strong> Buyurtma holati va qo‘llab-quvvatlash javoblarini yetkazish uchun qurilma tokeni saqlanadi.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Ma’lumotlar qanday himoyalanadi?</h2>
+      <ul>
+        <li>Ilova va server o‘rtasidagi barcha ma’lumot almashinuvi <strong>HTTPS (TLS/SSL)</strong> orqali shifrlanadi.</li>
+        <li>Mobil qurilmada kirish tokenlari shifrlangan xotirada (iOS Keychain / Android Keystore) saqlanadi.</li>
+        <li>Shaxsiy ma’lumotlar uchinchi shaxslarga reklama maqsadida sotilmaydi va berilmaydi.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="delete-account">
+      <h2 class="danger-title">3. Hisobni va ma’lumotlarni o‘chirish</h2>
+      <p>Siz istalgan vaqtda hisobingizni bevosita mobil ilova ichidan butunlay o‘chirishingiz mumkin:</p>
+      <ol>
+        <li>Ilovada <strong>Profil → Xavfsizlik</strong> bo‘limini oching.</li>
+        <li><strong>“Hisobni butunlay o‘chirish”</strong> tugmasini bosing.</li>
+        <li>Tasdiqlash uchun amaldagi parolingizni kiriting va <strong>O‘chirish</strong> tugmasini tasdiqlang.</li>
+      </ol>
+      <p style="margin-top:12px;">
+        Hisob o‘chirilganda barcha faol sessiyalar, saqlangan manzillar, push xabarnoma tokenlari va shaxsiy profil ma’lumotlari zudlik bilan o‘chiriladi (tugallangan moliyaviy buyurtmalar tarixi esa hisobdorlik uchun shaxsiy ma’lumotlaringizsiz anonimlashtiriladi).
+      </p>
+      <div class="contact">
+        Agar ilovaga kira olmayotgan bo‘lsangiz, hisobni o‘chirish bo‘yicha qo‘llab-quvvatlash xizmatiga murojaat qiling:<br />
+        Telefon: <strong>+998 88 628 88 22</strong> · Telegram: <strong>@zaraamarketbot</strong>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

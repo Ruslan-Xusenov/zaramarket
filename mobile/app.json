@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "ZaraMarket",
+    "slug": "zaramarket",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "uz.zaramarket.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "uz.zaramarket.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0071E3",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": false,
+          "faceIDPermission": "ZaraMarket hisobingiz xavfsizligi uchun Face ID ishlatiladi."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ZaraMarket biznesingiz va menyudagi taomlar uchun galereyadan rasm tanlashga ruxsat bering.",
+          "cameraPermission": "ZaraMarket rasmga olish uchun kameraga ruxsat bering."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ZaraMarket yetkazib berish manzilingizni tez aniqlash uchun joylashuvga ruxsat bering."
+        }
+      ],
+      "expo-notifications",
+      "./plugins/withServerCleartext"
+    ]
+  }
+}
