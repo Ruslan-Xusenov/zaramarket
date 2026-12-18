@@ -2,6 +2,10 @@
 
 **ZaraMarket** — Yandex Go uslubidagi yagona mobil super-ilova: **Do‘konlar**, **Kafelar**, **Xizmatlar** (sartaroshxonalar, go‘zallik salonlari va boshqa xizmatlar), hamda **Admin**, **Sotuvchi**, **Kafe** va **Oddiy foydalanuvchi** rollari bilan.
 
+- **Rasmiy sayt:** https://zaramarket.rustamovich.uz
+- **Maxfiylik siyosati va hisobni o‘chirish:** https://zaramarket.rustamovich.uz/privacy
+- **Android APK:** https://zaramarket.rustamovich.uz/ZaraMarket.apk
+
 ---
 
 ## Arxitektura
